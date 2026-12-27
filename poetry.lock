@@ -198,6 +198,22 @@ frozenlist = ">=1.1.0"
 typing-extensions = {version = ">=4.2", markers = "python_version < \"3.13\""}
 
 [[package]]
+name = "aiosqlite"
+version = "0.22.1"
+description = "asyncio bridge to the standard sqlite3 module"
+optional = false
+python-versions = ">=3.9"
+groups = ["main"]
+files = [
+    {file = "aiosqlite-0.22.1-py3-none-any.whl", hash = "sha256:21c002eb13823fad740196c5a2e9d8e62f6243bd9e7e4a1f87fb5e44ecb4fceb"},
+    {file = "aiosqlite-0.22.1.tar.gz", hash = "sha256:043e0bd78d32888c0a9ca90fc788b38796843360c855a7262a532813133a0650"},
+]
+
+[package.extras]
+dev = ["attribution (==1.8.0)", "black (==25.11.0)", "build (>=1.2)", "coverage[toml] (==7.10.7)", "flake8 (==7.3.0)", "flake8-bugbear (==24.12.12)", "flit (==3.12.0)", "mypy (==1.19.0)", "ufmt (==2.8.0)", "usort (==1.0.8.post1)"]
+docs = ["sphinx (==8.1.3)", "sphinx-mdinclude (==0.6.2)"]
+
+[[package]]
 name = "alembic"
 version = "1.17.2"
 description = "A database migration tool for SQLAlchemy."
@@ -736,95 +752,105 @@ files = [
 
 [[package]]
 name = "granian"
-version = "2.6.0"
+version = "2.8.10"
 description = "A Rust HTTP server for Python applications"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "granian-2.6.0-cp310-cp310-macosx_10_12_x86_64.whl", hash = "sha256:759e8be4481c5aede0080e3c20a9e1bc7c00258cd4810f88ebcfb6bdac298f03"},
-    {file = "granian-2.6.0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:6af5d9a088536798ee3188f1cbcffc5690ed38a53851825e4125c3bf3c9cfef3"},
-    {file = "granian-2.6.0-cp310-cp310-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:50c1cad7b2b0fb7c66169a12ab069e2f76f4d2a7390638e5b327504372976518"},
-    {file = "granian-2.6.0-cp310-cp310-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:a811d0b80099fe1da945e6d137d64dfe8e1dd07d3bf20e2e1eeae6f2c83adbb9"},
-    {file = "granian-2.6.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:61c7b04e5520ec3d749e53da414ba0ccc7773d7b24e8049539d47a4171aa922a"},
-    {file = "granian-2.6.0-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:d1bbe669228ba475adfdbebbae962f958be3002c742370000b7f5d06f895cacb"},
-    {file = "granian-2.6.0-cp310-cp310-musllinux_1_1_aarch64.whl", hash = "sha256:bdef48aab0846fd5c215acd1779328d067708859bbf44c4e9363daa51b8c98bd"},
-    {file = "granian-2.6.0-cp310-cp310-musllinux_1_1_armv7l.whl", hash = "sha256:8459a8b2335689ecb04b2ccba63cbcdf030c242a64ae77be68fb6e263984a150"},
-    {file = "granian-2.6.0-cp310-cp310-musllinux_1_1_x86_64.whl", hash = "sha256:dcde0783cb546304f0e20a1f99feb1a8795adfb0540c9278e5f9ef583edffb36"},
-    {file = "granian-2.6.0-cp310-cp310-win_amd64.whl", hash = "sha256:908a2dc5d2af1f275300827e5f8ec499206be995d777a86f850e7cc6fa722002"},
-    {file = "granian-2.6.0-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:38029b6c25ac5a9f8a6975b65846eee23d9fa7b91089a3ff6d11770d089020f3"},
-    {file = "granian-2.6.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:efd9c92bc5d245f10d6924847c25d7f20046c976a4817a87fd8476c22c222b16"},
-    {file = "granian-2.6.0-cp311-cp311-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:43e6a25d995206ba0a2fef65fea2789f36dde1006932ea2dcd9a096937c1afdd"},
-    {file = "granian-2.6.0-cp311-cp311-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:5d7ac1be5c65fef4e04fb9860ca7c985b9c305f8468d03c8527f006c23100c83"},
-    {file = "granian-2.6.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:318a7db03e771e2611a976a8c4ecc7ae39e43e2ebffd20a4c2371a71cdc5659c"},
-    {file = "granian-2.6.0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:cdb1ab7a0cedfa834c6e8e7c9e2530d80d6fd6f04076c2f6998629688f8ecb00"},
-    {file = "granian-2.6.0-cp311-cp311-musllinux_1_1_aarch64.whl", hash = "sha256:fd11a9275ad01c2d99a322c1d0c8af0ad162c541515ad1d55ef585fd321cd2b9"},
-    {file = "granian-2.6.0-cp311-cp311-musllinux_1_1_armv7l.whl", hash = "sha256:489b1e24b4360ecdaf08d404e13549d4377e77756d1911454abed9e0b559345a"},
-    {file = "granian-2.6.0-cp311-cp311-musllinux_1_1_x86_64.whl", hash = "sha256:17ba9fb67931852cf9d8eee23d1adb78c0e3106bd4ad440cf3b37ce124b4380c"},
-    {file = "granian-2.6.0-cp311-cp311-win_amd64.whl", hash = "sha256:93c2734364081e34a87b6f494e8057b5f25ba6baed4b609dbca33b3471d843ec"},
-    {file = "granian-2.6.0-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:b05b4fc5ce5855eb64a02b6e2c70b0d7e24632ee0d1193badfc0dace56688c11"},
-    {file = "granian-2.6.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:b6aad6e7ded7a0a916119cd3ee28aa989e619074a6ca1ba3dc19cf5ad608832c"},
-    {file = "granian-2.6.0-cp312-cp312-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:8e77509ad3a5654da1268db9d78d49357bf91ac2d3dcb1c58a00cda162d922a7"},
-    {file = "granian-2.6.0-cp312-cp312-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:e3a7cc82cdc5d0c7371d805f00866f51ece71bb0cb2e1f192b84834cf1a6844b"},
-    {file = "granian-2.6.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:2dbbce087a055eb64896b809a9a1f88161751815b112de4aa02ee4348f49cb73"},
-    {file = "granian-2.6.0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:a7fa2728d32dfaf3b1b2bf5b0b7c6d23bb75eaf62bd08b71b61797d292381970"},
-    {file = "granian-2.6.0-cp312-cp312-musllinux_1_1_aarch64.whl", hash = "sha256:70b3867c33e5c95d6eb722a5c8b847c36c670fc189821bf7aef9934e943c2574"},
-    {file = "granian-2.6.0-cp312-cp312-musllinux_1_1_armv7l.whl", hash = "sha256:7fb0448a292f2dda9c4130e394ac09ef1164713d873882fd3106ca6949ff0897"},
-    {file = "granian-2.6.0-cp312-cp312-musllinux_1_1_x86_64.whl", hash = "sha256:a5bd3c59fe3a7acb22e434749ff2258606a93bc5848fa96332a6ed4c752f4dc8"},
-    {file = "granian-2.6.0-cp312-cp312-win_amd64.whl", hash = "sha256:95ddf79727d7cda8e005c8bc1e09d57d907662eacfd918d774b7ffb3290dc6b9"},
-    {file = "granian-2.6.0-cp313-cp313-macosx_10_12_x86_64.whl", hash = "sha256:74f579e7295945119394dc05dd1565be1ac700f6f26c8271d8327dfabc95ec34"},
-    {file = "granian-2.6.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:f4e0e925d016e3dc43ae5950021c9ea0e9ee2ef1334a76ba7fbb80cc9e17c044"},
-    {file = "granian-2.6.0-cp313-cp313-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:6b568459abe4813e4968310312e26add3dab80c3ce5044b537ebfe464601fe9a"},
-    {file = "granian-2.6.0-cp313-cp313-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:0041ba59e4b89818db1772ea677bb619f5e3030060dcb6c57e8a17d72dc6210b"},
-    {file = "granian-2.6.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:7c032dca04171e4fbd54e587fe03aeef1825739d02ff3e3c49d578a8b5cc752c"},
-    {file = "granian-2.6.0-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:d5686da7358fede8e9a1e1344310c6e3cb2c4d02a1aca52c31c990fe6b7d6281"},
-    {file = "granian-2.6.0-cp313-cp313-musllinux_1_1_aarch64.whl", hash = "sha256:62c69bb23efe26a33ac39e4b6ca0237d84ed6d3bf47a5bb817e00a46c27369f2"},
-    {file = "granian-2.6.0-cp313-cp313-musllinux_1_1_armv7l.whl", hash = "sha256:2ee5087e4b876f29dd1a11e9c2dd8d864ecb207278767a33bba60975260f225d"},
-    {file = "granian-2.6.0-cp313-cp313-musllinux_1_1_x86_64.whl", hash = "sha256:3627b69f391a769acfad4ae26bbfce03b50c31eb5fbea18ec0a44f37c89cf0fd"},
-    {file = "granian-2.6.0-cp313-cp313-win_amd64.whl", hash = "sha256:5a2e3bf928c47b02b31c4f2aa12aa99ef3e9fc9c969fd2e26284fa2f1f91eb86"},
-    {file = "granian-2.6.0-cp313-cp313t-macosx_10_12_x86_64.whl", hash = "sha256:c66877f2b2a1ad6046a228ee228ed4faa43dd4949fbe07f61d5c38ad57506e02"},
-    {file = "granian-2.6.0-cp313-cp313t-macosx_11_0_arm64.whl", hash = "sha256:919ccfe3273c6325c82ecb2e62b5af4d1b57fdc9858ce725b8223af2e1d6e2cd"},
-    {file = "granian-2.6.0-cp313-cp313t-manylinux_2_12_i686.manylinux2010_i686.whl", hash = "sha256:7d6368281f9f1bfde53a71f67570b70df773e01329f7a113b248de453e5991c1"},
-    {file = "granian-2.6.0-cp313-cp313t-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:b3d0b7dd32a630336120c9a12e7ba7ca4e415bebd22d9735b19df593e01ffa40"},
-    {file = "granian-2.6.0-cp313-cp313t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:acb18fca86ff560ea5a3bf9dc342245e388409844c257d1125ff9a988c81080b"},
-    {file = "granian-2.6.0-cp313-cp313t-manylinux_2_28_aarch64.whl", hash = "sha256:3606f13ba2fd9afde1d879ef556afcccd17b55c57a9f6be8487626867fe94a20"},
-    {file = "granian-2.6.0-cp313-cp313t-musllinux_1_1_aarch64.whl", hash = "sha256:ca8188119daba0a343d2736dd4ed4d8d71ca5c0ca016a3f93599710906aa036f"},
-    {file = "granian-2.6.0-cp313-cp313t-musllinux_1_1_armv7l.whl", hash = "sha256:6ac9d479d4795ab9c7222829d220636250ee034d266ad89a9657b64fb6770b93"},
-    {file = "granian-2.6.0-cp313-cp313t-musllinux_1_1_x86_64.whl", hash = "sha256:b8cc3635676639c1c6fc336571e7cdd4d4f0be6e05c33ae06721a570b346ce21"},
-    {file = "granian-2.6.0-cp313-cp313t-win_amd64.whl", hash = "sha256:91fb08e02598a0059cd1cc1f807c085f2bc386c0deb370f216edadf75adee8b8"},
-    {file = "granian-2.6.0-cp314-cp314-macosx_10_12_x86_64.whl", hash = "sha256:cba1d4ac5b101c41fa916fb1ca5d5c359892b63d1470a9587055605c68850df8"},
-    {file = "granian-2.6.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:2c829ece96a49d431c01553e0c020a675624798659c74e3d800867a415376fef"},
-    {file = "granian-2.6.0-cp314-cp314-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:637153b653a85e1bb0cba2e10e321e2cbb1af1e9abab0feafd34eb612fe3fcdd"},
-    {file = "granian-2.6.0-cp314-cp314-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:b6c09792ca3807059ef8e58a7c7bc5620586414f03ebd4bb2e6cd044044f0165"},
-    {file = "granian-2.6.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:79e2f68d99f454d1c51aacc86bed346693c074f27c51fb19b8afe5dc375e1b70"},
-    {file = "granian-2.6.0-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:995f7b496b16484c97e8da9f44ead66307d6f532135a9890b0d27c88b8232df3"},
-    {file = "granian-2.6.0-cp314-cp314-musllinux_1_1_aarch64.whl", hash = "sha256:6d5db194527d52183b2dc17be9d68c59647bc66459c01a960407d446aa686c98"},
-    {file = "granian-2.6.0-cp314-cp314-musllinux_1_1_armv7l.whl", hash = "sha256:c9fd40f3db242eece303ab4e9da4c7c398c865d628d58ff747680c54775ea9e4"},
-    {file = "granian-2.6.0-cp314-cp314-musllinux_1_1_x86_64.whl", hash = "sha256:99dfa23b29e6a4f8cc2ec9b55946746f94ce305e474defef5c3c0e496471821e"},
-    {file = "granian-2.6.0-cp314-cp314-win_amd64.whl", hash = "sha256:22138a906503cb62cc25e26baa6d9e424ae26f9b46d7f852126d0a92fd9b3194"},
-    {file = "granian-2.6.0-cp314-cp314t-macosx_10_12_x86_64.whl", hash = "sha256:a8b356e8d96481c0fa67c2646a516b1f8985171995c0a40c5548352b75cae513"},
-    {file = "granian-2.6.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:f026d7a2f1395b02cba2b59613edfd463d9ef43aae33b3c5e41f2ac8d0752507"},
-    {file = "granian-2.6.0-cp314-cp314t-manylinux_2_12_i686.manylinux2010_i686.whl", hash = "sha256:15c888605406c9b29b7da8e3afa0ce31dabad7d446cf42a2033d1f184e280ef3"},
-    {file = "granian-2.6.0-cp314-cp314t-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:d9ce9ff8d4d9da73eb2e90c72eae986f823ab46b2c8c7ee091ec06e3c835a94e"},
-    {file = "granian-2.6.0-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:681f44fa950b50721250536477b068315322c447f60b6a7018a9d61385202d67"},
-    {file = "granian-2.6.0-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:cf23f25826e7c87c2cd9d984a358c14106d589febcd71af0f5392bb65fafb07a"},
-    {file = "granian-2.6.0-cp314-cp314t-musllinux_1_1_aarch64.whl", hash = "sha256:559985641cc1f0497f2c35d75126214f9cf9286ec6cea083fb1d0324712dbc47"},
-    {file = "granian-2.6.0-cp314-cp314t-musllinux_1_1_armv7l.whl", hash = "sha256:98718c08713d4afdf0e444f6236eeac6d01fdf08d0587f3c15da37fd12ee03f6"},
-    {file = "granian-2.6.0-cp314-cp314t-musllinux_1_1_x86_64.whl", hash = "sha256:c115726904be2186b1e621a2b4a292f8d0ccc4b0f41ac89dcbe4b50cbaa67414"},
-    {file = "granian-2.6.0-cp314-cp314t-win_amd64.whl", hash = "sha256:5bf42d8b4240f95a0edd227175161c0c93d465d6b8bb23abd65c2b82c37cfc44"},
-    {file = "granian-2.6.0-pp311-pypy311_pp73-macosx_10_12_x86_64.whl", hash = "sha256:323c096c7ebac19a16306708b4ed6abc9e57be572f0b9ff5dc65532be76f5d59"},
-    {file = "granian-2.6.0-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:b9736ab48a1b3d70152e495374d4c5b61e90ea2a79f1fc19889f8bba6c68b3b5"},
-    {file = "granian-2.6.0-pp311-pypy311_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:ee4b1f5f7ec7096bdffc98171b559cb703c0be68e1c49ff59c208b90870c6bba"},
-    {file = "granian-2.6.0-pp311-pypy311_pp73-manylinux_2_28_aarch64.whl", hash = "sha256:e1e27e9527cdcd8e767c52e091e69ade0082c9868107164e32331a9bf9ead621"},
-    {file = "granian-2.6.0-pp311-pypy311_pp73-musllinux_1_1_aarch64.whl", hash = "sha256:f9f9c5384f9370179d849c876c35da82f0ebd7389d04a3923c094a9e4e80afc5"},
-    {file = "granian-2.6.0-pp311-pypy311_pp73-musllinux_1_1_armv7l.whl", hash = "sha256:561a3b86523a0b0e5d636229e3f0dcd80118ace2b1d2d061ecddeba0044ae8ac"},
-    {file = "granian-2.6.0-pp311-pypy311_pp73-musllinux_1_1_x86_64.whl", hash = "sha256:8e12a70bdb3b5845f62dc2013527d5b150b6a4bc484f2dec555e6d27f4852e59"},
-    {file = "granian-2.6.0-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:2ce02a92e938a44ea942ea1be44056fd41861ce957cf4498f0258fb15b04210a"},
-    {file = "granian-2.6.0.tar.gz", hash = "sha256:d9b773633e411c7bf51590704e608e757dab09cd452fb18971a50a7d7c439677"},
+    {file = "granian-2.8.10-cp310-cp310-macosx_10_12_x86_64.whl", hash = "sha256:2579740843763787d86ec47b657c43546ddb429d611a2fccc8327803fd589d60"},
+    {file = "granian-2.8.10-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:e98124a0a3332bda14661f89d463324b191679b3acf1e055dd475aed8fafdb01"},
+    {file = "granian-2.8.10-cp310-cp310-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:59585e7efba220584ca1c0d3a8495a0893c67b0f04e25575755d806da60a990d"},
+    {file = "granian-2.8.10-cp310-cp310-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:426b1ffebe8a25e847b9c91145bf8cca8a430be7cbcf7036a8d7c7c943f959b8"},
+    {file = "granian-2.8.10-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:69bb064a84106faafb73f04b6763883e05e36397189264ac53a57b403a584509"},
+    {file = "granian-2.8.10-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:23c6bd9512b8efe04428ab4d6d82dea9513f7a2c14de97b78ca28f28976b4269"},
+    {file = "granian-2.8.10-cp310-cp310-musllinux_1_1_aarch64.whl", hash = "sha256:48e837e34fc9ab4dc479080327e1af2bb3619669794daa215bf2a657bcd5aea1"},
+    {file = "granian-2.8.10-cp310-cp310-musllinux_1_1_armv7l.whl", hash = "sha256:fa5ea4e4c7f50a43031d11adda58d6056bb7bc91bf01905192d4440ce6bf7a04"},
+    {file = "granian-2.8.10-cp310-cp310-musllinux_1_1_x86_64.whl", hash = "sha256:8d2f621f4ceb55c5f72be4b4109173363783379773b1aaa6042caf6581e9767c"},
+    {file = "granian-2.8.10-cp310-cp310-win_amd64.whl", hash = "sha256:4b74841b0a84071d214e9228e9ef87f28efa28ba32e636a0cf46a06405d47b49"},
+    {file = "granian-2.8.10-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:c46fe145925c26071987db444f83f302770434f36f57ca17b326f73fb2cec924"},
+    {file = "granian-2.8.10-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:3b7ccc4111634f6fb3a085b05a19e8f2fd11278e9ccec02b318f4aa01494f1e1"},
+    {file = "granian-2.8.10-cp311-cp311-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:713a900adfd8561b1e702652c893ebc54a080a5d69254471384bbe3251c2942a"},
+    {file = "granian-2.8.10-cp311-cp311-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:4a79bc5faa9d79afce3b5c4fd1a97aeacc507b0dc88e5daf22f84a521189796d"},
+    {file = "granian-2.8.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:0405dc426e2fc2bf1fd48dbaaf5cf02640341cbc6d1871e0a4d621935f9342d8"},
+    {file = "granian-2.8.10-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:a9e84d9313f92db97a6be480833fcec9bd3992de131ab7779b11c262de5a3370"},
+    {file = "granian-2.8.10-cp311-cp311-musllinux_1_1_aarch64.whl", hash = "sha256:1aee0d7f95d8e0c8eab2ad7f5550c0596c2cd7e561a892bedb75dd3dabb1a96c"},
+    {file = "granian-2.8.10-cp311-cp311-musllinux_1_1_armv7l.whl", hash = "sha256:79a7ff7b7c1dfeaf34c5a6c9e5413f7e463dab4951e276090b874fdb0c5b2c5b"},
+    {file = "granian-2.8.10-cp311-cp311-musllinux_1_1_x86_64.whl", hash = "sha256:f9c716fdb0e64e7ef2f16830edee31b7b3ce0606941956e70f6c0ae15756b1b6"},
+    {file = "granian-2.8.10-cp311-cp311-win_amd64.whl", hash = "sha256:97377b4091e8c5f43b3d8fc42da8b0c57574a00b2dcc5785ad5c0eb63af7d3df"},
+    {file = "granian-2.8.10-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:38b87c0579173b6b20671b12fa216a6ee2bec423435e1be4f7c30973f845aa75"},
+    {file = "granian-2.8.10-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:8d939fc0d6ba423187741d0d7ebc9d1e2b71e382cdc3c0f27ff27ad4a051149c"},
+    {file = "granian-2.8.10-cp312-cp312-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:1996fdf0b45053b2a286efa3a927fe44a6b40f0feaeb3a044d0e4923dd46068e"},
+    {file = "granian-2.8.10-cp312-cp312-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:62bfc94f987d5b7c176dffda82235c3e19ee3321d27f0a5b31ad328cba7462d3"},
+    {file = "granian-2.8.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:2de2011db782708d26c929853fc622c9ab2f6b2e01f2c700116cea07126bc1ba"},
+    {file = "granian-2.8.10-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:dde9a21f3eecdb4c5d6c53ad4168b97ca70209a5a91ba9f43a736293250573f8"},
+    {file = "granian-2.8.10-cp312-cp312-musllinux_1_1_aarch64.whl", hash = "sha256:1d39c65306b623710ffc7c3f48f96d9444890ce0f19fc0ac3f307ce76be87077"},
+    {file = "granian-2.8.10-cp312-cp312-musllinux_1_1_armv7l.whl", hash = "sha256:fb107fa7745140f8ddcddb6bfdaa78b5f7f7b60faa41892d75399b8fbce50717"},
+    {file = "granian-2.8.10-cp312-cp312-musllinux_1_1_x86_64.whl", hash = "sha256:a50897197b1b1b8169d4e3bc63f3fcf04699901d728026e907709f7f954cdcfe"},
+    {file = "granian-2.8.10-cp312-cp312-win_amd64.whl", hash = "sha256:d97c325fd178cb2034e94f89c492fc7988a345e3786e8a1fc357926be30a0ba2"},
+    {file = "granian-2.8.10-cp313-cp313-macosx_10_12_x86_64.whl", hash = "sha256:84e52ac4550d7783c775e1f06cac86b58d7fce70ee7b0ad2cc3a23fbe0fb2212"},
+    {file = "granian-2.8.10-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:f51feca0c5d7954119022ae66ddac5ab91069d25100d56c60225355d2b2961a6"},
+    {file = "granian-2.8.10-cp313-cp313-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:0c91a7932d91c15b96b2cddaebfd4a0db0c7b8d4ff3588b17a635cb1892fa321"},
+    {file = "granian-2.8.10-cp313-cp313-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:841fb109e8ad92ba3a5eccabdba218317ad2b2b0583c12767cbbd877ddae1cc5"},
+    {file = "granian-2.8.10-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:b9580f6c423b96d96bfb7803fca2f4d0eb88fdaacbeb4404f1fe5987061138d5"},
+    {file = "granian-2.8.10-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:e8cb47337835f24240e73b079e7bcc231ea88ad4274e334d9903233b1072a4aa"},
+    {file = "granian-2.8.10-cp313-cp313-musllinux_1_1_aarch64.whl", hash = "sha256:8c26710a705582024992eae60d6508f487437b8ea5c50064d655077d7b8dbbf5"},
+    {file = "granian-2.8.10-cp313-cp313-musllinux_1_1_armv7l.whl", hash = "sha256:aca1d7a1abe7b70aff48086edaf863d93f3c21acf8a792e9bc478ec1ed8c895e"},
+    {file = "granian-2.8.10-cp313-cp313-musllinux_1_1_x86_64.whl", hash = "sha256:9fdcc57d5a153f6dc75a19e687b2f7ff1b6a204391819abd2d93de42d455c60f"},
+    {file = "granian-2.8.10-cp313-cp313-win_amd64.whl", hash = "sha256:9836d40028315022c2dc19f32dfe5da0bc82bf54cb3b867ab79b9f1af9573fbd"},
+    {file = "granian-2.8.10-cp314-cp314-macosx_10_12_x86_64.whl", hash = "sha256:7cc3073d1d823f1ddd5b2a6e5e30bcb34a20f8d8723e4d2f50061ac9e8f80234"},
+    {file = "granian-2.8.10-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:d5993b7b27b7e25f04033afc47fefc2a47abad5c70560601d09c1ef4cf8c464b"},
+    {file = "granian-2.8.10-cp314-cp314-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:9435e513ffec451863d13f995a71e38b44aecf8c0732d8a43d4c48ddf2c89a95"},
+    {file = "granian-2.8.10-cp314-cp314-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:3730dbedf7250d9ebf9fb25afa9343d8477ad62dc46986f085814e62cfe3b2c3"},
+    {file = "granian-2.8.10-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:45d7154bd3b38971c51f754840a2c4495e099e5d5906694368a446e618f07fba"},
+    {file = "granian-2.8.10-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:b36a9b49fc9d25af16d83c29c3f98880ea28eeae789d9809f78ddf8569498886"},
+    {file = "granian-2.8.10-cp314-cp314-musllinux_1_1_aarch64.whl", hash = "sha256:77b646d4f11659d543458e002aba872ac719cff548ca8ec98b776a7a39e56df9"},
+    {file = "granian-2.8.10-cp314-cp314-musllinux_1_1_armv7l.whl", hash = "sha256:f5d6093abdbc225ba946f939b35a90ed3a72dbaceda23ed6751f93499a55ada8"},
+    {file = "granian-2.8.10-cp314-cp314-musllinux_1_1_x86_64.whl", hash = "sha256:ee67fcecf55ed4afa8e76cc89236f5bf97677aa2e884573d77271cd62e5b25ba"},
+    {file = "granian-2.8.10-cp314-cp314-win_amd64.whl", hash = "sha256:b2b8b4ffa0946c6354a9ea696212dce63135f16a436157863593ecdbc4795fca"},
+    {file = "granian-2.8.10-cp314-cp314t-macosx_10_12_x86_64.whl", hash = "sha256:e81e1609bd50456198f45dc95c4c6c2c4ee538221d8544c6af643e5a77efcb30"},
+    {file = "granian-2.8.10-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:beaa88cd0570e6ece3fd487c69c9c59bbffbc21f5402d6b4cbc82ce398ac45d9"},
+    {file = "granian-2.8.10-cp314-cp314t-manylinux2010_i686.manylinux_2_12_i686.whl", hash = "sha256:ad9aacc44d68c9e06e4691188427f22c49fca001173e379c914411085c759d78"},
+    {file = "granian-2.8.10-cp314-cp314t-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:72052292fc969ae4d12f6f03957589bb83d9cd0b12054b466ab75b519b26f889"},
+    {file = "granian-2.8.10-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:6f20c5ceeb9386740d5236b75f7228306b78f81f6e8e729831c5a859f824f6c1"},
+    {file = "granian-2.8.10-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:e4d54b4137567de84b31859bd629452fce831a364f7f17b341d0c8c5718599ab"},
+    {file = "granian-2.8.10-cp314-cp314t-musllinux_1_1_aarch64.whl", hash = "sha256:458d8d6c274102e191dc86960311bb44c5232e21e355cfcac5bc6346ad6c75b0"},
+    {file = "granian-2.8.10-cp314-cp314t-musllinux_1_1_armv7l.whl", hash = "sha256:7ad7f030cc6ff8ef3c5db60501812d3ed9e23f5d37d7e6f12253767b6c1fcc7b"},
+    {file = "granian-2.8.10-cp314-cp314t-musllinux_1_1_x86_64.whl", hash = "sha256:cc9eb19daf3e4fb90e3344f79234adfdb6a539c51bde36754f0d4fd2ce26adbd"},
+    {file = "granian-2.8.10-cp314-cp314t-win_amd64.whl", hash = "sha256:31e50445ade80d54fa19658ba8ae20293e1d09d315220276e0626945e82579e4"},
+    {file = "granian-2.8.10-cp315-cp315-macosx_10_12_x86_64.whl", hash = "sha256:e6d813d55be18a1a8136879b28d0d478651c80b1bd61a1ad27ef1d7b49011d6e"},
+    {file = "granian-2.8.10-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:16514e515b4d5b83ecba1a0908ee36174461f5628ef841ec410665e3114eb97b"},
+    {file = "granian-2.8.10-cp315-cp315-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:839a9673e840e0d0aceb9f53038df2449088ae7261d0725eef067a1d81be9535"},
+    {file = "granian-2.8.10-cp315-cp315-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:8e1e9d8010aef6caab48cddd6346172f339c4ea578b7ea5b9a517771ae7dfee7"},
+    {file = "granian-2.8.10-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:a2f9704423208f82176d7e80bad2d78785d6369032e45e954a191602e0566978"},
+    {file = "granian-2.8.10-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:15c0309f7c6267f4d6b80ee4ad7cf95a0f4955395a785b88b3c19148de429a95"},
+    {file = "granian-2.8.10-cp315-cp315-musllinux_1_1_aarch64.whl", hash = "sha256:c95cf2ae1e16c70b41fe0ed4a8ca61a25de4162591c40245f20847da50b77c0a"},
+    {file = "granian-2.8.10-cp315-cp315-musllinux_1_1_armv7l.whl", hash = "sha256:c27d22608ea3cc6a04a9da42960bd0ce4b9ee1a266ea089d489d57a8dbffef6a"},
+    {file = "granian-2.8.10-cp315-cp315-musllinux_1_1_x86_64.whl", hash = "sha256:97989913fb7f2b4155db9c9f5335432bdf743e9df1941af0a7a3856ec3f8e06a"},
+    {file = "granian-2.8.10-cp315-cp315-win_amd64.whl", hash = "sha256:94cdec02091646fbffddd59b76d8aecebdc3c7fb513a01944fcf691d6c3d1ad7"},
+    {file = "granian-2.8.10-cp315-cp315t-macosx_10_12_x86_64.whl", hash = "sha256:97fcd769a374c32979d00693ab86584cffc0d82b5e9d054f40b51d9ca234a8a2"},
+    {file = "granian-2.8.10-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:7033bb010e8308f6e0022dd20347247189f4d09f0cfc5f7c07dda6b8f3cd2a73"},
+    {file = "granian-2.8.10-cp315-cp315t-manylinux2010_i686.manylinux_2_12_i686.whl", hash = "sha256:d8f582006241e980aefc3350a3e6307c41736a31286847e18b2307300414306f"},
+    {file = "granian-2.8.10-cp315-cp315t-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:c309854226fa7e111c9b4000224109d9c672685ef2dc0aca59626628d37b010d"},
+    {file = "granian-2.8.10-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:b50cbde7322a788dfefc3d0de8abeb988fe701079e880165af1c6b5476760f2d"},
+    {file = "granian-2.8.10-cp315-cp315t-manylinux_2_28_aarch64.whl", hash = "sha256:7971dc52e49d47ab745bab740759b71aa38c054d297234d10f72e636509573ee"},
+    {file = "granian-2.8.10-cp315-cp315t-musllinux_1_1_aarch64.whl", hash = "sha256:2ecb6292f8bdebc20a49c5434652b7189c7f7ba73c4926dfc3032ca1680002f5"},
+    {file = "granian-2.8.10-cp315-cp315t-musllinux_1_1_armv7l.whl", hash = "sha256:8f6e93df6e5169b467df6e8b8b4b8ca157d575e6ee3acd21e2dba3b83f6cc148"},
+    {file = "granian-2.8.10-cp315-cp315t-musllinux_1_1_x86_64.whl", hash = "sha256:3e786f562cf03407286a5051719092bba17e437f7e5ca0fee0c524f42d8c6d45"},
+    {file = "granian-2.8.10-cp315-cp315t-win_amd64.whl", hash = "sha256:15fa5e57aaf0976c710fda3e18e9fac6861102aa9c4049db1447a6c542222357"},
+    {file = "granian-2.8.10-pp311-pypy311_pp73-macosx_10_12_x86_64.whl", hash = "sha256:3872228f1dfb59222ecca838d8c06ed3ed00882643353e74a13a34edf5098674"},
+    {file = "granian-2.8.10-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:77d81093a00b589373d18bb873562d0bf55d6ad908c07cc5aa15e10baf9a5788"},
+    {file = "granian-2.8.10-pp311-pypy311_pp73-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:a5a2958bd11413deda42f75648c397bdd99d54fc13c1d4fc71cb9163a5979084"},
+    {file = "granian-2.8.10-pp311-pypy311_pp73-manylinux_2_28_aarch64.whl", hash = "sha256:ebb7b6e00caf58f9838bb2061bb5b60d0178f4630afa28316c1a55c71c12a4b6"},
+    {file = "granian-2.8.10-pp311-pypy311_pp73-musllinux_1_1_aarch64.whl", hash = "sha256:fc8cb3ab61166387e32d4802ae3d669e5fa97e6456a0405fcbdc05988ec6a525"},
+    {file = "granian-2.8.10-pp311-pypy311_pp73-musllinux_1_1_armv7l.whl", hash = "sha256:28ced0f40d7d3c4b99872b541d0d719151215628a04d27fefedcee2510342c90"},
+    {file = "granian-2.8.10-pp311-pypy311_pp73-musllinux_1_1_x86_64.whl", hash = "sha256:c84ecacfc3b991bc42eb9ac54e456a3816f4ee62c3605d83b0cfe98c0223d621"},
+    {file = "granian-2.8.10-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:429f43c3e6d37a6515a7accd01ac44a1aa7340a0406e19e00cac88db0c5bc913"},
+    {file = "granian-2.8.10.tar.gz", hash = "sha256:18107b45703806c3976afb0099ccd0fff079c3510be34b85e2e90d2e16953863"},
 ]
 
 [package.dependencies]
-click = ">=8.0.0"
+click = ">=8.1.0"
 watchfiles = {version = ">=1.0,<2.0", optional = true, markers = "extra == \"reload\""}
 
 [package.extras]
@@ -843,7 +869,6 @@ description = "Lightweight in-process concurrent programming"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
-markers = "platform_machine == \"aarch64\" or platform_machine == \"ppc64le\" or platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"win32\" or platform_machine == \"WIN32\""
 files = [
     {file = "greenlet-3.3.0-cp310-cp310-macosx_11_0_universal2.whl", hash = "sha256:6f8496d434d5cb2dce025773ba5597f71f5410ae499d5dd9533e0653258cdb3d"},
     {file = "greenlet-3.3.0-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:b96dc7eef78fd404e022e165ec55327f935b9b52ff355b067eb4a0267fc1cffb"},
@@ -912,66 +937,83 @@ files = [
 ]
 
 [[package]]
-name = "httpcore"
-version = "1.0.9"
+name = "httpcore2"
+version = "2.18.2"
 description = "A minimal low-level HTTP client."
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.11"
 groups = ["main"]
+markers = "sys_platform != \"emscripten\""
 files = [
-    {file = "httpcore-1.0.9-py3-none-any.whl", hash = "sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55"},
-    {file = "httpcore-1.0.9.tar.gz", hash = "sha256:6e34463af53fd2ab5d807f399a9b45ea31c3dfa2276f15a2c3f00afff6e176e8"},
+    {file = "httpcore2-2.18.2-py3-none-any.whl", hash = "sha256:cd1679a427a9ae15145b8c5489d38f1a2e3eaf800c6172ad5047c4eb0fececf9"},
+    {file = "httpcore2-2.18.2.tar.gz", hash = "sha256:a794e9d7aecebfa87b67cb0d1b4db07eb307ffb7775c6c95c7f9de2e7b1c791d"},
 ]
 
 [package.dependencies]
-certifi = "*"
 h11 = ">=0.16"
+truststore = ">=0.10"
 
 [package.extras]
-asyncio = ["anyio (>=4.0,<5.0)"]
+asyncio = ["anyio (>=4.5.0,<5.0)"]
 http2 = ["h2 (>=3,<5)"]
 socks = ["socksio (==1.*)"]
-trio = ["trio (>=0.22.0,<1.0)"]
+trio = ["trio (>=0.34.0,<1.0)"]
 
 [[package]]
-name = "httpx"
-version = "0.28.1"
+name = "httpx2"
+version = "2.18.2"
 description = "The next generation HTTP client."
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "httpx-0.28.1-py3-none-any.whl", hash = "sha256:d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad"},
-    {file = "httpx-0.28.1.tar.gz", hash = "sha256:75e98c5f16b0f35b567856f597f06ff2270a374470a5c2392242528e3e3e42fc"},
+    {file = "httpx2-2.18.2-py3-none-any.whl", hash = "sha256:fd5a5442460e9ee9ca8c20cb8a804353a6405b53ede0deb63eecc530e357acc9"},
+    {file = "httpx2-2.18.2.tar.gz", hash = "sha256:2efbda213d2f2d3dc92516b7269b18f038fde2abdaaec9a57f14fa169fee22db"},
 ]
 
 [package.dependencies]
-anyio = "*"
-certifi = "*"
-httpcore = "==1.*"
-idna = "*"
+anyio = {version = ">=4.10", markers = "sys_platform != \"emscripten\""}
+httpcore2 = {version = "2.18.2", markers = "sys_platform != \"emscripten\""}
+httpx2-jsfetch = {version = "*", markers = "sys_platform == \"emscripten\" and python_version >= \"3.12\""}
+idna = ">=3.18"
+truststore = {version = ">=0.10", markers = "sys_platform != \"emscripten\""}
+typing-extensions = {version = ">=4.5.0", markers = "python_version < \"3.13\""}
 
 [package.extras]
-brotli = ["brotli ; platform_python_implementation == \"CPython\"", "brotlicffi ; platform_python_implementation != \"CPython\""]
-cli = ["click (==8.*)", "pygments (==2.*)", "rich (>=10,<14)"]
+brotli = ["brotli (>=1.2.0) ; platform_python_implementation == \"CPython\"", "brotlicffi (>=1.2.0.2) ; platform_python_implementation != \"CPython\""]
+cli = ["click (>=8.4.2)", "pygments (==2.*)", "rich (>=10,<16)"]
 http2 = ["h2 (>=3,<5)"]
 socks = ["socksio (==1.*)"]
-zstd = ["zstandard (>=0.18.0)"]
+ws = ["wsproto (>=1.2)"]
+zstd = ["backports-zstd (>=1.0.0) ; python_version <= \"3.13\""]
+
+[[package]]
+name = "httpx2-jsfetch"
+version = "1.0"
+description = "httpx2 transports for Emscripten/Pyodide, backed by the JavaScript fetch API."
+optional = false
+python-versions = ">=3.12"
+groups = ["main"]
+markers = "sys_platform == \"emscripten\""
+files = [
+    {file = "httpx2_jsfetch-1.0-py3-none-any.whl", hash = "sha256:cb916b707601e69a07721aabc8f3f6659be3a6893bc1ff5c6f9e02241df2da32"},
+    {file = "httpx2_jsfetch-1.0.tar.gz", hash = "sha256:70a0e3eabfef7cce5ad9c629f7d01ca05e418f586646f4ddf14782e4c1454c60"},
+]
 
 [[package]]
 name = "idna"
-version = "3.11"
+version = "3.22"
 description = "Internationalized Domain Names in Applications (IDNA)"
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "idna-3.11-py3-none-any.whl", hash = "sha256:771a87f49d9defaf64091e6e6fe9c18d4833f140bd19464795bc32d966ca37ea"},
-    {file = "idna-3.11.tar.gz", hash = "sha256:795dafcc9c04ed0c1fb032c2aa73654d8e8c5023a7df64a53f39190ada629902"},
+    {file = "idna-3.22-py3-none-any.whl", hash = "sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"},
+    {file = "idna-3.22.tar.gz", hash = "sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"},
 ]
 
 [package.extras]
-all = ["flake8 (>=7.1.1)", "mypy (>=1.11.2)", "pytest (>=8.3.2)", "ruff (>=0.6.2)"]
+all = ["coverage (>=7.10.0)", "hypothesis (>=6.141.1)", "mypy (>=1.11.2)", "pytest (>=8.3.2)", "ruff (>=0.16.0)", "ty (>=0.0.37)"]
 
 [[package]]
 name = "mako"
@@ -1882,57 +1924,58 @@ six = ">=1.5"
 
 [[package]]
 name = "python-engineio"
-version = "4.12.3"
+version = "4.16.1"
 description = "Engine.IO server and client for Python"
 optional = false
-python-versions = ">=3.6"
+python-versions = ">=3.8"
 groups = ["main"]
 files = [
-    {file = "python_engineio-4.12.3-py3-none-any.whl", hash = "sha256:7c099abb2a27ea7ab429c04da86ab2d82698cdd6c52406cb73766fe454feb7e1"},
-    {file = "python_engineio-4.12.3.tar.gz", hash = "sha256:35633e55ec30915e7fc8f7e34ca8d73ee0c080cec8a8cd04faf2d7396f0a7a7a"},
+    {file = "python_engineio-4.16.1-py3-none-any.whl", hash = "sha256:19294e869a77ae6c982943807c5216b806e5fc1e46ec5420607ff4b564897e71"},
+    {file = "python_engineio-4.16.1.tar.gz", hash = "sha256:e660612f445d0a7dc379f7191c010ba0e8eba0536d6cd5f062b71a0471b3f0de"},
 ]
 
 [package.dependencies]
 simple-websocket = ">=0.10.0"
 
 [package.extras]
-asyncio-client = ["aiohttp (>=3.4)"]
+asyncio-client = ["aiohttp (>=3.11)"]
 client = ["requests (>=2.21.0)", "websocket-client (>=0.54.0)"]
-docs = ["sphinx"]
+dev = ["tox"]
+docs = ["furo", "sphinx"]
 
 [[package]]
 name = "python-multipart"
-version = "0.0.21"
+version = "0.0.37"
 description = "A streaming multipart parser for Python"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "python_multipart-0.0.21-py3-none-any.whl", hash = "sha256:cf7a6713e01c87aa35387f4774e812c4361150938d20d232800f75ffcf266090"},
-    {file = "python_multipart-0.0.21.tar.gz", hash = "sha256:7137ebd4d3bbf70ea1622998f902b97a29434a9e8dc40eb203bbcf7c2a2cba92"},
+    {file = "python_multipart-0.0.37-py3-none-any.whl", hash = "sha256:d5b93904aa435d764f9fe8136daf870671aeaba51655be8c1112131bfe8369cd"},
+    {file = "python_multipart-0.0.37.tar.gz", hash = "sha256:fb853e2f2e160cd6139a296c638bb656ab78c5fd37ae07b73e50801b7d936808"},
 ]
 
 [[package]]
 name = "python-socketio"
-version = "5.15.1"
+version = "5.20.0"
 description = "Socket.IO server and client for Python"
 optional = false
 python-versions = ">=3.8"
 groups = ["main"]
 files = [
-    {file = "python_socketio-5.15.1-py3-none-any.whl", hash = "sha256:abc3528803563ed9a2010bc76829afe21d7a308a1e5651171fdb582d12e2ace0"},
-    {file = "python_socketio-5.15.1.tar.gz", hash = "sha256:54fe3e5580ea06a1b29b541e8ef32fe956846c99a76059e343e43aada754efdd"},
+    {file = "python_socketio-5.20.0-py3-none-any.whl", hash = "sha256:e4237184d9c0b528583f78efac9192c4597b9e8aba9c516a546635241dc4e73c"},
+    {file = "python_socketio-5.20.0.tar.gz", hash = "sha256:095733dc7d6812ca26befdcaba3972c54c882675fd2bfc428cc6e66bbbe38194"},
 ]
 
 [package.dependencies]
 bidict = ">=0.21.0"
-python-engineio = ">=4.11.0"
+python-engineio = ">=4.15.1"
 
 [package.extras]
 asyncio-client = ["aiohttp (>=3.4)"]
 client = ["requests (>=2.21.0)", "websocket-client (>=0.54.0)"]
 dev = ["tox"]
-docs = ["sphinx"]
+docs = ["furo", "sphinx"]
 
 [[package]]
 name = "redis"
@@ -1954,60 +1997,314 @@ ocsp = ["cryptography (>=36.0.1)", "pyopenssl (>=20.0.1)", "requests (>=2.31.0)"
 
 [[package]]
 name = "reflex"
-version = "0.8.23"
+version = "0.12.1.post1"
 description = "Web apps in pure Python."
 optional = false
-python-versions = "<4.0,>=3.10"
+python-versions = "<4.0,>=3.11"
 groups = ["main"]
 files = [
-    {file = "reflex-0.8.23-py3-none-any.whl", hash = "sha256:a9efe8f360c6fa703f3a3d38a1c0fe6a63902f3fcd8a72ea1fe0eb506321d8f3"},
-    {file = "reflex-0.8.23.tar.gz", hash = "sha256:296d4f75ab6d1a70639780842d3e38985365e53f10e2620fab80428ce7e6748a"},
+    {file = "reflex-0.12.1.post1-py3-none-any.whl", hash = "sha256:edae5d3024ed83468e713af217fad969b2bccf32085038b9b9e030522627d06d"},
+    {file = "reflex-0.12.1.post1.tar.gz", hash = "sha256:384ef55c24d8bb71361feadee401ab9c59f40e662668c336c008ba38b94d1f47"},
 ]
 
 [package.dependencies]
-alembic = ">=1.15.2,<2.0"
+aiosqlite = {version = ">=0.20.0", optional = true, markers = "extra == \"db\""}
+alembic = {version = ">=1.15.2,<2.0", optional = true, markers = "extra == \"db\""}
 click = ">=8.2"
-granian = {version = ">=2.5.5", extras = ["reload"]}
-httpx = ">=0.23.3,<1.0"
-packaging = ">=24.2,<26"
-platformdirs = ">=4.3.7,<5.0"
+granian = {version = ">=2.7.4", extras = ["reload"]}
+greenlet = {version = ">=3.3", optional = true, markers = "extra == \"db\""}
+httpx2 = ">=2.15.1,<3.0"
+packaging = ">=24.2,<27"
 psutil = {version = ">=7.0.0,<8.0", markers = "sys_platform == \"win32\""}
-pydantic = ">=1.10.21,<3.0"
-python-multipart = ">=0.0.20,<1.0"
-python-socketio = ">=5.12.0,<6.0"
-redis = ">=5.2.1,<8.0"
-reflex-hosting-cli = ">=0.1.59"
-rich = ">=13,<15"
-sqlmodel = [
-    {version = ">=0.0.27,<0.1"},
-    {version = ">=0.0.27,<0.1", optional = true, markers = "extra == \"db\""},
-]
-starlette = ">=0.47.0"
+pydantic = {version = ">=2.12.0,<3.0", optional = true, markers = "extra == \"db\""}
+python-engineio = ">=4.13.2,<5.0"
+python-multipart = ">=0.0.32,<1.0"
+python-socketio = ">=5.16.2,<6.0"
+redis = ">=6.4,<9.0"
+reflex-base = "0.12.1.post1"
+reflex-components-code = ">=0.11.1"
+reflex-components-core = ">=0.12.1"
+reflex-components-dataeditor = ">=0.10.3"
+reflex-components-gridjs = ">=0.10.1"
+reflex-components-lucide = ">=1.1.3"
+reflex-components-markdown = ">=0.12.0"
+reflex-components-moment = ">=0.10.2"
+reflex-components-plotly = ">=0.11.1"
+reflex-components-radix = ">=0.12.1"
+reflex-components-react-player = ">=0.10.1"
+reflex-components-recharts = ">=0.10.1"
+reflex-components-sonner = ">=0.10.2"
+reflex-hosting-cli = ">=0.2.10"
+rich = ">=13,<16"
+sqlmodel = {version = ">=0.0.24", optional = true, markers = "extra == \"db\""}
+starlette = ">=1.3.1"
 typing-extensions = ">=4.13.0"
-wrapt = ">=1.17.0,<3.0"
 
 [package.extras]
-db = ["alembic (>=1.15.2,<2.0)", "pydantic (>=1.10.21,<3.0)", "sqlmodel (>=0.0.24,<0.1)"]
-monitoring = ["pyleak (>=0.1.14,<1.0)"]
+db = ["aiosqlite (>=0.20.0)", "alembic (>=1.15.2,<2.0)", "greenlet (>=3.3)", "pydantic (>=2.12.0,<3.0)", "sqlmodel (>=0.0.24)"]
+pydantic = ["reflex-base[pydantic]"]
+testing = ["psutil (>=7.0.0,<8.0)", "selenium (>=4.0.0,<5.0)", "uvicorn (>=0.34.0,<1.0)"]
+
+[[package]]
+name = "reflex-base"
+version = "0.12.1.post1"
+description = "Core types for the Reflex framework."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_base-0.12.1.post1-py3-none-any.whl", hash = "sha256:d31f6f870530342a5479fecc7e2fa7ba7fc8533784cb9092ff88bdedb08916a1"},
+    {file = "reflex_base-0.12.1.post1.tar.gz", hash = "sha256:97d4bcde81bdcfedf26d772136d2024d6a95ee331bdedccfe3e19c8e97f4c565"},
+]
+
+[package.dependencies]
+packaging = ">=24.2,<27"
+platformdirs = ">=4.3.7,<5.0"
+rich = ">=13,<16"
+typing-extensions = ">=4.13.0"
+wrapt = ">=1.17.0,<2.6"
+
+[package.extras]
+pydantic = ["pydantic (>=2.12.0,<3.0)"]
+
+[[package]]
+name = "reflex-build-sdk"
+version = "0.1.9"
+description = "Python client for the Reflex Build API."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_build_sdk-0.1.9-py3-none-any.whl", hash = "sha256:0780e4b5cf5988a697e8aaf13ca73f292ab21be81bc0c82b4fe5a193a687ef5a"},
+    {file = "reflex_build_sdk-0.1.9.tar.gz", hash = "sha256:863f3e2013b71e6c20176593dd36ee7399d1e18e411f8cc519ad9610980ad00f"},
+]
+
+[package.dependencies]
+httpx2 = {version = ">=2.0.0,<3.0", optional = true, markers = "extra == \"httpx2\""}
+
+[package.extras]
+aiohttp = ["aiohttp (>=3.10.0,<4.0)"]
+httpx = ["httpx (>=0.25.1,<1.0)"]
+httpx2 = ["httpx2 (>=2.0.0,<3.0)"]
+triggers = ["cryptography (>=48.0)"]
+
+[[package]]
+name = "reflex-components-code"
+version = "0.11.1"
+description = "Reflex code display components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_code-0.11.1-py3-none-any.whl", hash = "sha256:c6a76516074361536f7f530e4800ac5a1cddf564f8278a4e30b8701ab59daa2f"},
+    {file = "reflex_components_code-0.11.1.tar.gz", hash = "sha256:b04e2d2ebe1f2c9175653235f520268ae39370bc411c6b021cbc9206194f7e71"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.0"
+reflex-components-core = ">=0.10.0"
+reflex-components-lucide = ">=1.1.0"
+reflex-components-radix = ">=0.10.0"
+
+[[package]]
+name = "reflex-components-core"
+version = "0.12.2"
+description = "UI components for Reflex."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_core-0.12.2-py3-none-any.whl", hash = "sha256:5ab613628692ed2d3773fd0c79a478dc0e7a52ace5826a1d8cf67fa9d20195a1"},
+    {file = "reflex_components_core-0.12.2.tar.gz", hash = "sha256:94a11fb43ee987bbff2d4e8e7e38b37b061465914d9105cb41821677f51239a8"},
+]
+
+[package.dependencies]
+python-multipart = ">=0.0.21"
+reflex-base = ">=0.12.1"
+reflex-components-lucide = ">=1.1.0"
+reflex-components-sonner = ">=0.10.0"
+starlette = ">=0.47.0"
+typing-extensions = ">=4.0.0"
+
+[[package]]
+name = "reflex-components-dataeditor"
+version = "0.10.3"
+description = "Reflex dataeditor components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_dataeditor-0.10.3-py3-none-any.whl", hash = "sha256:326fe4542fceed5c395c266ac0e4c54cb7733daf502987e6202fb7fac2aa172e"},
+    {file = "reflex_components_dataeditor-0.10.3.tar.gz", hash = "sha256:2367155c4138b4e239c3301fa46dbc875f252972e0c516bf120199b9680909ed"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.1"
+reflex-components-core = ">=0.10.0"
+
+[[package]]
+name = "reflex-components-gridjs"
+version = "0.10.1"
+description = "Reflex gridjs components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_gridjs-0.10.1-py3-none-any.whl", hash = "sha256:96dcd428ab80093a0b59ac3e4b9f9cad136a6fdb7fbade73db5a05ae05a969fd"},
+    {file = "reflex_components_gridjs-0.10.1.tar.gz", hash = "sha256:2a2901aad9a9f4beb731dd4819ff7495ad9f19e21558f65b1df378e203a03939"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.0"
+
+[[package]]
+name = "reflex-components-lucide"
+version = "1.1.3"
+description = "Reflex lucide components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_lucide-1.1.3-py3-none-any.whl", hash = "sha256:b77b4781215b245190bd4d4818528ba859119703d2b2f20d84a1ec3a35516e43"},
+    {file = "reflex_components_lucide-1.1.3.tar.gz", hash = "sha256:71ecc542d3a75a4da7f6a23922fcb110bb4937cc03b464740b1dab9e4c391582"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.0"
+
+[[package]]
+name = "reflex-components-markdown"
+version = "0.12.0"
+description = "Reflex markdown components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_markdown-0.12.0-py3-none-any.whl", hash = "sha256:bf10efb9584a0793ecebc361dcffa35b183cd4ee8dfe75d4783bf0c63f9cf283"},
+    {file = "reflex_components_markdown-0.12.0.tar.gz", hash = "sha256:9bbe30b76413021109eb107f137bab1a771da4059bfdf9b63fa2cf40b5908d4f"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.0"
+reflex-components-code = ">=0.10.0"
+reflex-components-core = ">=0.10.0"
+reflex-components-radix = ">=0.10.0"
+
+[[package]]
+name = "reflex-components-moment"
+version = "0.10.2"
+description = "Reflex moment components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_moment-0.10.2-py3-none-any.whl", hash = "sha256:f546c93358b746b2a01cc12bdaf0b600e6040f03f80c68017174ba071efb2f2e"},
+    {file = "reflex_components_moment-0.10.2.tar.gz", hash = "sha256:f7334f441e2cdd82f5bc0abfa2ef2af7f5540aa7d35a1e2e588701854d4eadfd"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.0"
+
+[[package]]
+name = "reflex-components-plotly"
+version = "0.11.1"
+description = "Reflex plotly components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_plotly-0.11.1-py3-none-any.whl", hash = "sha256:dedab8c393c6280494d1e7c3583cccfb37c2ae400cad3f2b829ba9dd44e4a1ff"},
+    {file = "reflex_components_plotly-0.11.1.tar.gz", hash = "sha256:372c82b14c62a55712210761d6d40c74e9e0983b4c5b468d274fc75be4925016"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.0"
+reflex-components-core = ">=0.10.0"
+
+[[package]]
+name = "reflex-components-radix"
+version = "0.12.1"
+description = "Reflex radix components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_radix-0.12.1-py3-none-any.whl", hash = "sha256:cb45b68ca14f5425856e23458d9a426a2c7ae6658d021b332d1cb9a8965ff7fa"},
+    {file = "reflex_components_radix-0.12.1.tar.gz", hash = "sha256:652789c9da1fca7027c348b3a535ada8926e390cafc2400c74c82fe8c92bfc64"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.1"
+reflex-components-core = ">=0.10.1"
+reflex-components-lucide = ">=1.1.0"
+
+[[package]]
+name = "reflex-components-react-player"
+version = "0.10.1"
+description = "Reflex react-player components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_react_player-0.10.1-py3-none-any.whl", hash = "sha256:9b2e9b2ed971d2245a9c18a66afb1646ca7cd36109a4a8fb6cce939e7b7b8adb"},
+    {file = "reflex_components_react_player-0.10.1.tar.gz", hash = "sha256:409713a676dbce014c73bc33b029ab8ab5cf69f63adc539ddb35911e124b6979"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.0"
+reflex-components-core = ">=0.10.0"
+
+[[package]]
+name = "reflex-components-recharts"
+version = "0.10.1"
+description = "Reflex recharts components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_recharts-0.10.1-py3-none-any.whl", hash = "sha256:7338167726c4531d14c222e692d51895d5aa380b51006c7c2ada71c4789bd61e"},
+    {file = "reflex_components_recharts-0.10.1.tar.gz", hash = "sha256:07dee3e9f9a9ba682caf17336d1c6cc7122566aba70081497bb7264be5e102e6"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.0"
+reflex-components-core = ">=0.10.0"
+
+[[package]]
+name = "reflex-components-sonner"
+version = "0.10.2"
+description = "Reflex sonner components."
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "reflex_components_sonner-0.10.2-py3-none-any.whl", hash = "sha256:5d2d9bbed724fd303d9b3ccf2e67a3e99bc91944370b30afef104a6b894d4dc8"},
+    {file = "reflex_components_sonner-0.10.2.tar.gz", hash = "sha256:9a81ae81aee2c576b058252b41c734ffb28bc8cd3cf2efbe293d072bc192a4dd"},
+]
+
+[package.dependencies]
+reflex-base = ">=0.10.0"
+reflex-components-lucide = ">=1.1.0"
 
 [[package]]
 name = "reflex-hosting-cli"
-version = "0.1.60"
+version = "0.2.10"
 description = "Reflex Hosting CLI"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "reflex_hosting_cli-0.1.60-py3-none-any.whl", hash = "sha256:26b340ea1cc4ee007c21d1ef7df200265f7e1d4551a826825f1f76ac04fe0c29"},
-    {file = "reflex_hosting_cli-0.1.60.tar.gz", hash = "sha256:cabb03e5a5e034393c9c3ce12088fadafc49ad933efe1555bb9cb93afd9a819f"},
+    {file = "reflex_hosting_cli-0.2.10-py3-none-any.whl", hash = "sha256:b4cfc91ba12805c84b64e6d75fddb9e3978a931d56e9af8a44be515781e0946e"},
+    {file = "reflex_hosting_cli-0.2.10.tar.gz", hash = "sha256:42b516956c653ce524cc68c6d4a4076d788b51cf45e2f87a8930c7ddbba9be8b"},
 ]
 
 [package.dependencies]
 click = ">=8.2"
-httpx = ">=0.25.1,<1.0"
+httpx2 = ">=2.15.1,<3.0"
 packaging = ">=24.2"
 platformdirs = ">=3.10.0,<5.0"
-rich = ">=13,<15"
+reflex-build-sdk = {version = ">=0.1.8,<0.2", extras = ["httpx2"]}
+rich = ">=13,<16"
 
 [[package]]
 name = "requests"
@@ -2190,22 +2487,35 @@ SQLAlchemy = ">=2.0.14,<2.1.0"
 
 [[package]]
 name = "starlette"
-version = "0.50.0"
+version = "1.11.2"
 description = "The little ASGI library that shines."
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "starlette-0.50.0-py3-none-any.whl", hash = "sha256:9e5391843ec9b6e472eed1365a78c8098cfceb7a74bfd4d6b1c0c0095efb3bca"},
-    {file = "starlette-0.50.0.tar.gz", hash = "sha256:a2a17b22203254bcbc2e1f926d2d55f3f9497f769416b3190768befe598fa3ca"},
+    {file = "starlette-1.11.2-py3-none-any.whl", hash = "sha256:90b90d0111f9dee1411d613b4a57efb31e6cd8c3f506efddd5f7b15dd32e1aa1"},
+    {file = "starlette-1.11.2.tar.gz", hash = "sha256:1b1fea89bb142be4c71d5f5570ad4f113a418c5909c5bb351a69a041a4cd89dc"},
 ]
 
 [package.dependencies]
-anyio = ">=3.6.2,<5"
+anyio = ">=4.0.0,<5"
 typing-extensions = {version = ">=4.10.0", markers = "python_version < \"3.13\""}
 
 [package.extras]
-full = ["httpx (>=0.27.0,<0.29.0)", "itsdangerous", "jinja2", "python-multipart (>=0.0.18)", "pyyaml"]
+full = ["httpx (>=0.27.0,<0.29.0)", "httpx2 (>=2.0.0)", "itsdangerous", "jinja2", "opentelemetry-api", "python-multipart (>=0.0.18)", "pyyaml"]
+
+[[package]]
+name = "truststore"
+version = "0.10.5"
+description = "Verify certificates using native system trust stores"
+optional = false
+python-versions = ">=3.10"
+groups = ["main"]
+markers = "sys_platform != \"emscripten\""
+files = [
+    {file = "truststore-0.10.5-py3-none-any.whl", hash = "sha256:9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c"},
+    {file = "truststore-0.10.5.tar.gz", hash = "sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd"},
+]
 
 [[package]]
 name = "typing-extensions"
@@ -2681,4 +2991,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "0ef7bed7a45f67d409e3bcda9e27ba14a90e0d5cc6c7594c5a559ce2b487dad1"
+content-hash = "7cf8384b71f09d440eb20385212d08d8e837b3f4202d44edf873913dffd25af7"
